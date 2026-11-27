@@ -9,11 +9,11 @@ let package = Package(
         .executable(name: "MacMiga", targets: ["MacMiga"])
     ],
     dependencies: [
-        .package(path: "Packages/M68K"),
+        .package(url: "https://github.com/AgentiLoop/M68K.git", from: "1.0.0"),
         .package(url: "https://github.com/AgentiLoop/AutoUpdateKit.git", from: "1.1.0")
     ],
     targets: [
-        .target(name: "MacMigaCore", dependencies: ["M68K"]),
+        .target(name: "MacMigaCore", dependencies: [.product(name: "M68K", package: "M68K")]),
         .executableTarget(name: "MacMiga", dependencies: ["MacMigaCore",
                                                           .product(name: "AutoUpdateKit", package: "AutoUpdateKit")]),
         .executableTarget(name: "KickstartProbe", dependencies: ["MacMigaCore"], path: "Tools"),
