@@ -1,5 +1,5 @@
 {
-  "originHash" : "14e5d5249607e62bd501578db8cb9291c8f15b0d49445451f56217f42e260ac9",
+  "originHash" : "93414da1788344d16c82aef706716da5bb3ab9d7c282bd1300cea6f463498119",
   "pins" : [
     {
       "identity" : "autoupdatekit",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/AgentiLoop/M68K.git",
       "state" : {
-        "revision" : "0ca673a376de40e0dc3e7b31d1c1126b179e257b",
-        "version" : "1.0.0"
+        "revision" : "b72546d7a331bc1e09da025fd3e604f31a6d3b64",
+        "version" : "1.1.0"
       }
     }
   ],

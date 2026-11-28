@@ -94,6 +94,7 @@ Swift Package Manager fetches the two dependencies, the 68000 core
 `.build/release`: `MacMiga`, the app, and the command-line tools `MakeHardfile`
 (see "Making a hard disk") and `KickstartProbe` (see "Local Kickstart startup
 probe").
+Every program's options are summarised in [COMMAND_LINE.md](COMMAND_LINE.md).
 
 `Bundle/make-app.sh` builds a Universal (Apple silicon + Intel) app at
 `.build/MacMiga.app`, with the icon drawn by `Bundle/MakeIcon.swift` and the

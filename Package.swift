@@ -9,7 +9,7 @@ let package = Package(
         .executable(name: "MacMiga", targets: ["MacMiga"])
     ],
     dependencies: [
-        .package(url: "https://github.com/AgentiLoop/M68K.git", from: "1.0.0"),
+        .package(url: "https://github.com/AgentiLoop/M68K.git", from: "1.1.0"),
         .package(url: "https://github.com/AgentiLoop/AutoUpdateKit.git", from: "1.1.0")
     ],
     targets: [
