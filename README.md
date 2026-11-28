@@ -3,9 +3,9 @@
 A Commodore Amiga 500 emulator for macOS, written in Swift. MacMiga is open
 source under the [MIT License](LICENSE) and a work in progress.
 
-**[Website](https://macmiga.xcf.ai) · [Download 0.0.2](https://github.com/AgentiLoop/MacMiga/releases/tag/v0.0.2) · [Sister project: C64 / C128](https://c64.xcf.ai)**
+**[Website](https://macmiga.xcf.ai) · [Download 0.0.3](https://github.com/AgentiLoop/MacMiga/releases/tag/v0.0.3) · [Sister project: C64 / C128](https://c64.xcf.ai)**
 
-The 0.0.2 download is a Universal app for Apple silicon and Intel Macs running
+The 0.0.3 download is a Universal app for Apple silicon and Intel Macs running
 macOS 13 or newer, signed with Developer ID, notarized by Apple, and stapled.
 Unzip it, move MacMiga.app to Applications, then supply your own Kickstart ROM
 and disk images. No ROMs, operating systems, or games are included.
@@ -103,7 +103,7 @@ available, otherwise ad-hoc signing for local builds.
 
 `Bundle/make-app.sh --release` requires Developer ID signing, enables the
 hardened runtime, submits the archive to Apple, staples and validates the ticket,
-and checks Gatekeeper before creating `.build/MacMiga-0.0.2-universal.zip`
+and checks Gatekeeper before creating `.build/MacMiga-0.0.3-universal.zip`
 and `.build/SHA256SUMS.txt`. The default notary keychain profile is
 `App Store Connect Profile`; override it with `NOTARY_PROFILE`, or choose a
 signing identity with `SIGN_ID`.
